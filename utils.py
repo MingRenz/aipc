@@ -13,6 +13,8 @@ class JsonLoad:
             datas=f.readlines()
 
         for data in datas:
+            if data.strip() == "":
+                continue
             res.append(json.loads(data))
         return res
 
