@@ -27,7 +27,7 @@ JUDGE_SYSTEM_PROMPT = (
 )
 
 
-def get_client() -> OpenAI:
+def get_client_p() -> OpenAI:
     api_key = os.getenv("DEEPSEEK_API_KEY")
     if not api_key:
         raise ValueError("未读取到 DEEPSEEK_API_KEY，请检查根目录下的 .env 文件。")
@@ -75,7 +75,7 @@ def grade_by_llm(trace: dict, task: dict, judge_model: str = "deepseek-chat") ->
         "rubrics": task['expected']['rubrics']
     }
     try:
-        client = get_client()
+        client = get_client_p()
 
         resp = client.chat.completions.create(
             model=judge_model,  # 相当于请求体里的 model 字段
