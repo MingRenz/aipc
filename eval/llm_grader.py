@@ -3,7 +3,7 @@ import os
 from dotenv import load_dotenv
 from openai import OpenAI
 
-from utils import JsonLoad
+from utils.json_load import JsonLoad
 
 load_dotenv()
 

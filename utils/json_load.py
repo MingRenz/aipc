@@ -19,6 +19,6 @@ class JsonLoad:
         return res
 
 if __name__ == '__main__':
-    res=JsonLoad().load_json('./agent/sample_trace.json')
-    res=JsonLoad().load_jsonl('./data/tasks.jsonl')
+    res=JsonLoad().load_json('../agent/sample_trace.json')
+    res=JsonLoad().load_jsonl('../data/tasks.jsonl')
     print(res)

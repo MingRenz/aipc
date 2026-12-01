@@ -1,5 +1,5 @@
 from collections import defaultdict
-from utils import JsonLoad
+from utils.json_load import JsonLoad
 
 def grade_by_code(trace: dict, task: dict) -> dict:
     """

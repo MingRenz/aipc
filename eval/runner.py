@@ -1,4 +1,4 @@
-from utils import JsonLoad
+from utils.json_load import JsonLoad
 from agent.agent import run_agent
 from agent.tools import MockShopEnv, TOOLS_SCHEMA
 from .code_grader import grade_by_code
